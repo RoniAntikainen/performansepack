@@ -1,0 +1,5 @@
+{
+  "provider": "supabase",
+  "apiUrl": "https://YOUR-PROJECT-REF.supabase.co/functions/v1/license",
+  "publicAnonKey": "YOUR_SUPABASE_ANON_KEY"
+}

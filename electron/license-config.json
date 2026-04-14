@@ -1,0 +1,5 @@
+{
+  "provider": "supabase",
+  "apiUrl": "https://otgwgbqxbzbqwhrnkecq.supabase.co/functions/v1/license",
+  "publicAnonKey": "sb_publishable_iKf4xch5Lv9_f1-SPjTVcw_XxlbsgH5"
+}
